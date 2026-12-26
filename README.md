@@ -13,21 +13,23 @@
   <a href="https://necofuryai.dev/en/archive/">Blog</a>
 </p>
 
-## Languages
+## ⚡ Tech Stack
 
 <!-- GitHub automatically links standalone images. -->
-<p>
-  <picture><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/typescript/typescript-original.svg" width="24" align="top" alt="" /></picture>&nbsp;<strong>TypeScript</strong> &ensp;
-  <picture><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/python/python-original.svg" width="26" align="top" alt="" /></picture>&nbsp;<strong>Python</strong> &ensp;
-  <picture><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/go/go-original.svg" width="26" align="top" alt="" /></picture>&nbsp;<strong>Go</strong>
-</p>
-
-<br />
-
-## Infrastructure & Tools :pencil2:
-
 <!-- Encode commas in srcset so GitHub keeps the icon list in one URL. -->
 <p align="center">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://skillicons.dev/icons?i=ts%2Cpy%2Cgo&amp;theme=dark&amp;perline=3"
+    />
+    <img
+      src="https://skillicons.dev/icons?i=ts,py,go&amp;theme=light&amp;perline=3"
+      alt="TypeScript, Python, and Go"
+      width="161"
+    />
+  </picture>
+  <br />
   <picture>
     <source
       media="(prefers-color-scheme: dark)"
@@ -43,7 +45,7 @@
 
 <br />
 
-## GitHub Stats :bar_chart:
+## :bar_chart: GitHub Stats
 
 <p align="center">
   <picture>
@@ -107,13 +109,6 @@
 </details>
 
 <br />
-
-<!-- ## Contest
-
-![](./kaggle-badges/CompetitionsRank/plastic-black.svg)
-![](./kaggle-plates/Competitions/black.svg)
-
-<be /> -->
 
 ## :snake: :snake: :snake:
 
