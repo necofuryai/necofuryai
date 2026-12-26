@@ -26,21 +26,19 @@
 
 ## Infrastructure & Tools :pencil2:
 
+<!-- Encode commas in srcset so GitHub keeps the icon list in one URL. -->
 <p align="center">
-  <a href="https://github.com/tandpfun/skill-icons#gh-light-mode-only">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://skillicons.dev/icons?i=aws%2Cgcp%2Cgithub%2Cgithubactions%2Cterraform%2Cdocker%2Ckubernetes%2Cbun%2Cnextjs%2Cpostgres%2Cmysql%2Cvscode%2Cfigma%2Cobsidian&amp;theme=dark&amp;perline=7"
+    />
     <img
-      src="https://skillicons.dev/icons?i=aws,gcp,github,githubactions,terraform,docker,kubernetes,bun,nextjs,postgres,mysql,vscode,figma,obsidian&amp;theme=light&amp;perline=7#gh-light-mode-only"
+      src="https://skillicons.dev/icons?i=aws,gcp,github,githubactions,terraform,docker,kubernetes,bun,nextjs,postgres,mysql,vscode,figma,obsidian&amp;theme=light&amp;perline=7"
       alt="AWS, Google Cloud, GitHub, GitHub Actions, Terraform, Docker, Kubernetes, Bun, Next.js, PostgreSQL, MySQL, VS Code, Figma, and Obsidian"
       width="386"
     />
-  </a>
-  <a href="https://github.com/tandpfun/skill-icons#gh-dark-mode-only">
-    <img
-      src="https://skillicons.dev/icons?i=aws,gcp,github,githubactions,terraform,docker,kubernetes,bun,nextjs,postgres,mysql,vscode,figma,obsidian&amp;theme=dark&amp;perline=7#gh-dark-mode-only"
-      alt="AWS, Google Cloud, GitHub, GitHub Actions, Terraform, Docker, Kubernetes, Bun, Next.js, PostgreSQL, MySQL, VS Code, Figma, and Obsidian"
-      width="386"
-    />
-  </a>
+  </picture>
 </p>
 
 <br />
