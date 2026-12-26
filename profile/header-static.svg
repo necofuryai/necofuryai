@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="248" viewBox="0 0 900 248" role="img" aria-labelledby="title description">
+  <title id="title">necofuryai</title>
+  <desc id="description">Backend and cloud infrastructure, developer tools, and open source. A cat watches the stars above blue waves.</desc>
+  <style>
+    .blue { stop-color: #53a3f2 }
+    @media (prefers-color-scheme: dark) {
+      .blue { stop-color: #63b3ff }
+    }
+  </style>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2=".25">
+      <stop class="blue" stop-color="#53a3f2"/>
+      <stop offset="1" stop-color="#c6e1ff"/>
+    </linearGradient>
+    <clipPath id="shore">
+      <path d="M0 210q225 36 450 0t450 0t450 0t450 0V0H0Z"/>
+    </clipPath>
+  </defs>
+  <path fill="#79bafb" opacity=".48" d="M0 211q225 -48 450 0t450 0t450 0t450 0V155H0Z"/>
+  <g clip-path="url(#shore)">
+    <rect width="900" height="248" fill="url(#sky)"/>
+    <g fill="#fff">
+      <path d="M96 42Q98 69 117 71Q98 73 96 100Q94 73 75 71Q94 69 96 42Z"/>
+      <path d="M140 99Q141 116 154 117Q141 118 140 135Q139 118 126 117Q139 116 140 99Z"/>
+      <circle cx="59" cy="129" r="3.5"/>
+      <circle cx="142" cy="50" r="3"/>
+    </g>
+    <g fill="#1a222b" transform="translate(729 92) scale(1.45)">
+      <path d="M58 76C86 86 100 63 87 49Q81 43 76 49" fill="none" stroke="#1a222b" stroke-width="7" stroke-linecap="round"/>
+      <path d="M34 42Q20 56 23 80L19 98H70L66 80Q68 56 53 42Z"/>
+      <path d="M32 68L33 88M51 68L52 88" stroke="#c6e1ff" opacity=".55" stroke-width="1.5" stroke-linecap="round"/>
+      <g>
+        <path d="M21 39Q17 33 20 23L20 6Q20 3 23 5L36 16Q43 14 50 16L62 6Q65 4 65 8L66 26C74 58 26 57 21 39Z"/>
+        <g fill="#c6e1ff">
+          <ellipse cx="30" cy="31" rx="2.3" ry="3.8"/>
+          <ellipse cx="48" cy="31" rx="2.3" ry="3.8"/>
+        </g>
+        <path d="M36 36h6l-3 3z" fill="#c6e1ff"/>
+        <path d="M24 36L10 34M24 39L12 42M59 36L73 33M59 39L72 42" stroke="#1a222b" stroke-width="1.8" stroke-linecap="round"/>
+      </g>
+    </g>
+    <path fill="#fff" opacity=".38" d="M0 202q225 -36 450 0t450 0t450 0t450 0V248H0Z"/>
+  </g>
+  <g fill="#1a222b" text-anchor="middle">
+    <text x="450" y="102" font-family="system-ui, sans-serif" font-size="78" font-weight="700" letter-spacing="-1.5">necofuryai</text>
+    <text x="450" y="157" font-family="Menlo, Consolas, monospace" font-size="33" textLength="540" lengthAdjust="spacingAndGlyphs">Backend &amp; Cloud Infrastructure</text>
+  </g>
+</svg>

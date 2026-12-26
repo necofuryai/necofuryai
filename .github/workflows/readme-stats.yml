@@ -15,7 +15,7 @@ jobs:
         uses: readme-tools/github-readme-stats-action@v1
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&count_private=true&show_icons=true&custom_title=GitHub Stats&hide_border=true&theme=tokyonight
+          options: username=${{ github.repository_owner }}&count_private=true&show_icons=true&custom_title=Activity&show=prs_merged&hide=stars&hide_rank=true&card_width=350&line_height=28&hide_border=true&theme=tokyonight&title_color=63b3ff&icon_color=63b3ff&text_color=d1d9e0&bg_color=151b23
           path: profile/stats.svg
           token: ${{ secrets.README_STATS }}
 
@@ -23,7 +23,7 @@ jobs:
         uses: readme-tools/github-readme-stats-action@v1
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&count_private=true&show_icons=true&custom_title=GitHub Stats&hide_border=true&theme=default
+          options: username=${{ github.repository_owner }}&count_private=true&show_icons=true&custom_title=Activity&show=prs_merged&hide=stars&hide_rank=true&card_width=350&line_height=28&hide_border=true&theme=default&title_color=005fa8&icon_color=1675b8&text_color=1f2328&bg_color=f6f8fa
           path: profile/stats-light.svg
           token: ${{ secrets.README_STATS }}
 
@@ -31,7 +31,7 @@ jobs:
         uses: readme-tools/github-readme-stats-action@v1
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&layout=donut&count_private=true&show_icons=true&theme=tokyonight&hide_border=true
+          options: username=${{ github.repository_owner }}&layout=donut&count_private=true&show_icons=true&theme=tokyonight&hide_border=true&title_color=63b3ff&text_color=d1d9e0&bg_color=151b23
           path: profile/top-langs.svg
           token: ${{ secrets.README_STATS }}
 
@@ -39,7 +39,7 @@ jobs:
         uses: readme-tools/github-readme-stats-action@v1
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&layout=donut&count_private=true&show_icons=true&theme=default&hide_border=true
+          options: username=${{ github.repository_owner }}&layout=donut&count_private=true&show_icons=true&theme=default&hide_border=true&title_color=005fa8&text_color=1f2328&bg_color=f6f8fa
           path: profile/top-langs-light.svg
           token: ${{ secrets.README_STATS }}
 

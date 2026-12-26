@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="248" viewBox="0 0 900 248" role="img" aria-labelledby="title description">
+  <title id="title">necofuryai</title>
+  <desc id="description">Backend and cloud infrastructure, developer tools, and open source. A cat watches the stars above blue waves.</desc>
+  <style>
+    .blue { stop-color: #53a3f2 }
+    @media (prefers-color-scheme: dark) {
+      .blue { stop-color: #63b3ff }
+    }
+
+    /* The first line and the entire scene are visible without animation. */
+    .tools, .oss, .cursor { display: none }
+    @media (prefers-reduced-motion: no-preference) {
+      .name { animation: arrive .8s ease-out }
+      .swell { animation: drift 12s linear infinite }
+      .ripple { animation: drift 8s linear infinite reverse }
+      .star { animation: twinkle 3.6s ease-in-out infinite }
+      .small { animation-delay: -1.8s }
+      .eyes { transform-origin: 39px 31px; animation: blink 6.6s infinite }
+      .tail { transform-origin: 57px 77px; animation: sway 3.8s ease-in-out infinite }
+      .head { transform-origin: 42px 48px; animation: tilt 9s ease-in-out infinite }
+
+      /* Each caption gets six seconds. Its clip and cursor move one character at a time. */
+      .backend { --start: 0s; --letters: 30; --from: -540px }
+      .tools { --start: 6s; --letters: 24; --from: -432px }
+      .oss { --start: 12s; --letters: 27; --from: -486px }
+      .tools, .oss, .cursor { display: inline }
+      .type { animation: type 18s steps(var(--letters)) var(--start) infinite both }
+      .caption { animation: active 18s linear var(--start) infinite both }
+
+      @keyframes arrive {
+        from { opacity: .4; transform: translateY(8px) }
+        to { opacity: 1; transform: translateY(0) }
+      }
+      @keyframes drift { to { transform: translateX(-900px) } }
+      @keyframes twinkle { 0%, 100% { opacity: 1 } 50% { opacity: .28 } }
+      @keyframes blink {
+        0%, 33%, 36%, 81%, 84%, 100% { transform: scaleY(1) }
+        34.5%, 82.5% { transform: scaleY(.08) }
+      }
+      @keyframes sway {
+        0%, 100% { transform: rotate(-17deg) }
+        50% { transform: rotate(9deg) }
+      }
+      @keyframes tilt {
+        0%, 30%, 68%, 100% { transform: rotate(0) }
+        40%, 55% { transform: rotate(-8deg) }
+      }
+      @keyframes type {
+        0%, 33.3333%, 100% { transform: translateX(var(--from)) }
+        10%, 29% { transform: translateX(0) }
+      }
+      @keyframes active {
+        0%, 33.3333%, 100% { opacity: 0 }
+        .1%, 33% { opacity: 1 }
+      }
+    }
+  </style>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2=".25">
+      <stop class="blue" stop-color="#53a3f2"/>
+      <stop offset="1" stop-color="#c6e1ff"/>
+    </linearGradient>
+    <clipPath id="shore">
+      <path class="swell" d="M0 210q225 36 450 0t450 0t450 0t450 0V0H0Z"/>
+    </clipPath>
+    <clipPath id="backend"><path class="backend type" d="M180 123h540v50H180Z"/></clipPath>
+    <clipPath id="tools"><path class="tools type" d="M234 123h432v50H234Z"/></clipPath>
+    <clipPath id="oss"><path class="oss type" d="M207 123h486v50H207Z"/></clipPath>
+  </defs>
+  <path class="ripple" fill="#79bafb" opacity=".48" d="M0 211q225 -48 450 0t450 0t450 0t450 0V155H0Z"/>
+  <g clip-path="url(#shore)">
+    <rect width="900" height="248" fill="url(#sky)"/>
+    <g fill="#fff">
+      <path class="star" d="M96 42Q98 69 117 71Q98 73 96 100Q94 73 75 71Q94 69 96 42Z"/>
+      <path class="star small" d="M140 99Q141 116 154 117Q141 118 140 135Q139 118 126 117Q139 116 140 99Z"/>
+      <circle cx="59" cy="129" r="3.5"/>
+      <circle cx="142" cy="50" r="3"/>
+    </g>
+    <g fill="#1a222b" transform="translate(729 92) scale(1.45)">
+      <path class="tail" d="M58 76C86 86 100 63 87 49Q81 43 76 49" fill="none" stroke="#1a222b" stroke-width="7" stroke-linecap="round"/>
+      <path d="M34 42Q20 56 23 80L19 98H70L66 80Q68 56 53 42Z"/>
+      <path d="M32 68L33 88M51 68L52 88" stroke="#c6e1ff" opacity=".55" stroke-width="1.5" stroke-linecap="round"/>
+      <g class="head">
+        <path d="M21 39Q17 33 20 23L20 6Q20 3 23 5L36 16Q43 14 50 16L62 6Q65 4 65 8L66 26C74 58 26 57 21 39Z"/>
+        <g class="eyes" fill="#c6e1ff">
+          <ellipse cx="30" cy="31" rx="2.3" ry="3.8"/>
+          <ellipse cx="48" cy="31" rx="2.3" ry="3.8"/>
+        </g>
+        <path d="M36 36h6l-3 3z" fill="#c6e1ff"/>
+        <path d="M24 36L10 34M24 39L12 42M59 36L73 33M59 39L72 42" stroke="#1a222b" stroke-width="1.8" stroke-linecap="round"/>
+      </g>
+    </g>
+    <path class="ripple" fill="#fff" opacity=".38" d="M0 202q225 -36 450 0t450 0t450 0t450 0V248H0Z"/>
+  </g>
+  <g fill="#1a222b" text-anchor="middle">
+    <text class="name" x="450" y="102" font-family="system-ui, sans-serif" font-size="78" font-weight="700" letter-spacing="-1.5">necofuryai</text>
+    <g font-family="Menlo, Consolas, monospace" font-size="33">
+      <!-- WebKit needs the animated clip on the group rather than the text. -->
+      <g class="backend caption">
+        <g clip-path="url(#backend)">
+          <text x="450" y="157" textLength="540" lengthAdjust="spacingAndGlyphs">Backend &amp; Cloud Infrastructure</text>
+        </g>
+        <path class="type cursor" d="M720 132h3v30h-3Z"/>
+      </g>
+      <g class="tools caption">
+        <g clip-path="url(#tools)">
+          <text x="450" y="157" textLength="432" lengthAdjust="spacingAndGlyphs">Building developer tools</text>
+        </g>
+        <path class="type cursor" d="M666 132h3v30h-3Z"/>
+      </g>
+      <g class="oss caption">
+        <g clip-path="url(#oss)">
+          <text x="450" y="157" textLength="486" lengthAdjust="spacingAndGlyphs">Contributing to open source</text>
+        </g>
+        <path class="type cursor" d="M693 132h3v30h-3Z"/>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,24 +1,75 @@
-## Hi there 👋
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./profile/header-static.svg" />
+  <img
+    src="./profile/header.svg"
+    alt="necofuryai — Software engineer working on backend systems, cloud infrastructure, developer tools, and open source"
+    width="100%"
+  />
+</picture>
 
-- 💻 My website’s [link](https://necofuryai.dev/).
-- 🔭 I’m currently working as a software engineer.
+<p align="center">
+  <a href="https://necofuryai.dev/en/">Website</a> &nbsp;·&nbsp;
+  <a href="https://necofuryai.dev/en/about/">About me</a> &nbsp;·&nbsp;
+  <a href="https://necofuryai.dev/en/archive/">Blog</a>
+</p>
+
+## Languages
+
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/typescript/typescript-original.svg" width="24" align="top" alt="" />&nbsp;<strong>TypeScript</strong> &ensp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/python/python-original.svg" width="26" align="top" alt="" />&nbsp;<strong>Python</strong> &ensp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/go/go-original.svg" width="26" align="top" alt="" />&nbsp;<strong>Go</strong>
+</p>
 
 <br />
 
-## Recent Activities :rocket:
+## Infrastructure & Tools :pencil2:
 
 <p align="center">
-  <img
-    src="./profile/stats-light.svg#gh-light-mode-only"
-    alt="GitHub stats"
-    width="700"
-  />
-  <img
-    src="./profile/stats.svg#gh-dark-mode-only"
-    alt="GitHub stats"
-    width="700"
-  />
+  <a href="https://github.com/tandpfun/skill-icons#gh-light-mode-only">
+    <img
+      src="https://skillicons.dev/icons?i=aws,gcp,github,githubactions,terraform,docker,kubernetes,bun,nextjs,postgres,mysql,vscode,figma,obsidian&amp;theme=light&amp;perline=7#gh-light-mode-only"
+      alt="AWS, Google Cloud, GitHub, GitHub Actions, Terraform, Docker, Kubernetes, Bun, Next.js, PostgreSQL, MySQL, VS Code, Figma, and Obsidian"
+      width="386"
+    />
+  </a>
+  <a href="https://github.com/tandpfun/skill-icons#gh-dark-mode-only">
+    <img
+      src="https://skillicons.dev/icons?i=aws,gcp,github,githubactions,terraform,docker,kubernetes,bun,nextjs,postgres,mysql,vscode,figma,obsidian&amp;theme=dark&amp;perline=7#gh-dark-mode-only"
+      alt="AWS, Google Cloud, GitHub, GitHub Actions, Terraform, Docker, Kubernetes, Bun, Next.js, PostgreSQL, MySQL, VS Code, Figma, and Obsidian"
+      width="386"
+    />
+  </a>
+</p>
+
+<br />
+
+## GitHub Stats :bar_chart:
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/stats.svg" />
+    <img src="./profile/stats-light.svg" alt="GitHub activity, including total and merged pull requests" width="350" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/top-langs.svg" />
+    <img src="./profile/top-langs-light.svg" alt="Most used languages by code size" width="350" />
+  </picture>
   <br />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=necofuryai&amp;mode=weekly&amp;card_width=495&amp;card_height=170&amp;hide_border=true&amp;theme=github-dark-blue&amp;background=151B23&amp;ring=63B3FF&amp;fire=63B3FF&amp;currStreakLabel=63B3FF" />
+    <img
+      src="https://streak-stats.demolab.com/?user=necofuryai&amp;mode=weekly&amp;card_width=495&amp;card_height=170&amp;hide_border=true&amp;background=F6F8FA&amp;ring=53A3F2&amp;fire=53A3F2&amp;currStreakLabel=005FA8"
+      alt="Total GitHub contributions, current weekly streak, and longest weekly streak"
+      width="495"
+    />
+  </picture>
+</p>
+
+<details>
+<summary>More activity charts</summary>
+
+<p align="center">
   <img
     src="https://raw.githubusercontent.com/necofuryai/necofuryai/main/profile-summary-card-output/github/0-profile-details.svg#gh-light-mode-only"
     alt="GitHub profile details"
@@ -44,34 +95,7 @@
       width="700"
     />
   </a>
-</p>
-
-<br />
-
-## My Best Skills :pencil2:
-
-<p align="center">
-  <a href="https://github.com/tandpfun/skill-icons#gh-light-mode-only">
-    <img
-      src="https://skillicons.dev/icons?i=aws,gcp,github,githubactions,terraform,docker,kubernetes,rust,go,py,lua,ts,bun,nextjs,postgres,mysql,vscode,figma,obsidian&amp;theme=light&amp;perline=10#gh-light-mode-only"
-      alt="My best skills"
-      width="554"
-    />
-  </a>
-  <a href="https://github.com/tandpfun/skill-icons#gh-dark-mode-only">
-    <img
-      src="https://skillicons.dev/icons?i=aws,gcp,github,githubactions,terraform,docker,kubernetes,rust,go,py,lua,ts,bun,nextjs,postgres,mysql,vscode,figma,obsidian&amp;theme=dark&amp;perline=10#gh-dark-mode-only"
-      alt="My best skills"
-      width="554"
-    />
-  </a>
-</p>
-
-<br />
-
-## Languages :computer:
-
-<p align="center">
+  <br />
   <img
     src="https://raw.githubusercontent.com/necofuryai/necofuryai/main/profile-summary-card-output/github/1-repos-per-language.svg#gh-light-mode-only"
     alt="Top languages by repository"
@@ -92,18 +116,8 @@
     alt="Top languages by commit"
     width="340"
   />
-  <br />
-  <img
-    src="./profile/top-langs-light.svg#gh-light-mode-only"
-    alt="Most used languages"
-    width="340"
-  />
-  <img
-    src="./profile/top-langs.svg#gh-dark-mode-only"
-    alt="Most used languages"
-    width="340"
-  />
 </p>
+</details>
 
 <br />
 
@@ -148,7 +162,10 @@
   width="100%"
 />
 
-<br />
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./profile/footer-static.svg" />
+  <img src="./profile/footer.svg" alt="" width="100%" />
+</picture>
 
 <!--📊
 <a href="https://github.com/anuraghazra/github-readme-stats"><img alt="github stats" height="158px" src="https://github-readme-stats.vercel.app/api?username=necofuryai&include_all_commits=true&count_private=true&show_icons=true&theme=blue-green" /></a>
