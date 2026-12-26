@@ -15,10 +15,11 @@
 
 ## Languages
 
+<!-- GitHub automatically links standalone images. -->
 <p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/typescript/typescript-original.svg" width="24" align="top" alt="" />&nbsp;<strong>TypeScript</strong> &ensp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/python/python-original.svg" width="26" align="top" alt="" />&nbsp;<strong>Python</strong> &ensp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/go/go-original.svg" width="26" align="top" alt="" />&nbsp;<strong>Go</strong>
+  <picture><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/typescript/typescript-original.svg" width="24" align="top" alt="" /></picture>&nbsp;<strong>TypeScript</strong> &ensp;
+  <picture><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/python/python-original.svg" width="26" align="top" alt="" /></picture>&nbsp;<strong>Python</strong> &ensp;
+  <picture><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/go/go-original.svg" width="26" align="top" alt="" /></picture>&nbsp;<strong>Go</strong>
 </p>
 
 <br />
@@ -127,27 +128,6 @@
 ![](./kaggle-plates/Competitions/black.svg)
 
 <be /> -->
-
-## Achievements :trophy:
-
-<p align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy#gh-light-mode-only">
-    <img
-      src="https://trophy.ryglcloud.net/?username=necofuryai&amp;no-frame=true&amp;no-bg=true&amp;theme=flat&amp;column=9#gh-light-mode-only"
-      alt="GitHub profile trophies"
-      width="100%"
-    />
-  </a>
-  <a href="https://github.com/ryo-ma/github-profile-trophy#gh-dark-mode-only">
-    <img
-      src="https://trophy.ryglcloud.net/?username=necofuryai&amp;no-frame=true&amp;no-bg=true&amp;theme=onedark&amp;column=9#gh-dark-mode-only"
-      alt="GitHub profile trophies"
-      width="100%"
-    />
-  </a>
-</p>
-
-<br />
 
 ## :snake: :snake: :snake:
 
