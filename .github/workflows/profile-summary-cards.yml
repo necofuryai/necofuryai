@@ -1,11 +1,9 @@
 name: GitHub-Profile-Summary-Cards
 
 on:
-  # `*/24` in the hour field resolves to hour 0 only, so this literally matches
-  # every minute of 00:00-00:59 UTC. GitHub throttles scheduled runs, so in
-  # practice it fires once a day (observed ~02:30 UTC).
   schedule:
-    - cron: "* */24 * * *"
+    # Daily at 00:17 UTC (09:17 JST).
+    - cron: "17 0 * * *"
   workflow_dispatch:
 
 jobs:
