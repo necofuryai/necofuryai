@@ -21,24 +21,12 @@
   <picture>
     <source
       media="(prefers-color-scheme: dark)"
-      srcset="https://skillicons.dev/icons?i=ts%2Cpy%2Cgo&amp;theme=dark&amp;perline=3"
+      srcset="https://skillicons.dev/icons?i=ts%2Cpy%2Cgo%2Caws%2Cgcp%2Cgithub%2Cgithubactions%2Cterraform%2Cdocker%2Ckubernetes%2Cbun%2Cnextjs%2Cpostgres%2Cmysql%2Cvscode%2Cfigma%2Cobsidian&amp;theme=dark&amp;perline=17"
     />
     <img
-      src="https://skillicons.dev/icons?i=ts,py,go&amp;theme=light&amp;perline=3"
-      alt="TypeScript, Python, and Go"
-      width="161"
-    />
-  </picture>
-  <br />
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://skillicons.dev/icons?i=aws%2Cgcp%2Cgithub%2Cgithubactions%2Cterraform%2Cdocker%2Ckubernetes%2Cbun%2Cnextjs%2Cpostgres%2Cmysql%2Cvscode%2Cfigma%2Cobsidian&amp;theme=dark&amp;perline=7"
-    />
-    <img
-      src="https://skillicons.dev/icons?i=aws,gcp,github,githubactions,terraform,docker,kubernetes,bun,nextjs,postgres,mysql,vscode,figma,obsidian&amp;theme=light&amp;perline=7"
-      alt="AWS, Google Cloud, GitHub, GitHub Actions, Terraform, Docker, Kubernetes, Bun, Next.js, PostgreSQL, MySQL, VS Code, Figma, and Obsidian"
-      width="386"
+      src="https://skillicons.dev/icons?i=ts,py,go,aws,gcp,github,githubactions,terraform,docker,kubernetes,bun,nextjs,postgres,mysql,vscode,figma,obsidian&amp;theme=light&amp;perline=17"
+      alt="TypeScript, Python, Go, AWS, Google Cloud, GitHub, GitHub Actions, Terraform, Docker, Kubernetes, Bun, Next.js, PostgreSQL, MySQL, VS Code, Figma, and Obsidian"
+      width="948"
     />
   </picture>
 </p>
