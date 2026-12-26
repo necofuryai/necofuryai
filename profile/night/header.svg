@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="252" viewBox="0 0 900 252" role="img" aria-labelledby="title description">
+  <title id="title">necofuryai</title>
+  <desc id="description">Backend and Cloud Infrastructure. A rooftop cat watches a shooting star over the moonlit city.</desc>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .nf-pulse { animation: nf-glow 3.2s ease-in-out infinite }
+      .nf-comet { animation: nf-comet 6s linear infinite }
+      .nf-nighttail { transform-origin: 731px 187px; animation: nf-nighttail 4s ease-in-out infinite }
+
+      @keyframes nf-glow {
+        0%, 100% { opacity: 1 }
+        55% { opacity: .26 }
+      }
+      @keyframes nf-comet {
+        0% { opacity: 0; transform: translateX(145px) }
+        5%, 20% { opacity: 1 }
+        27%, 100% { opacity: 0; transform: translateX(-96px) }
+      }
+      @keyframes nf-nighttail {
+        0%, 100% { transform: rotate(-6deg) }
+        50% { transform: rotate(12deg) }
+      }
+    }
+  </style>
+  <defs>
+    <linearGradient id="nf-blue-hour" x1="0" y1="0" x2=".17" y2="1">
+      <stop stop-color="#07183c"/>
+      <stop offset=".52" stop-color="#103876"/>
+      <stop offset=".87" stop-color="#277ade"/>
+      <stop offset="1" stop-color="#8bcdff"/>
+    </linearGradient>
+    <radialGradient id="nf-lunar">
+      <stop stop-color="#b7f3ff" stop-opacity=".8"/>
+      <stop offset="1" stop-color="#53a3f2" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="nf-falling">
+      <stop stop-color="#ecfaff"/>
+      <stop offset="1" stop-color="#edfaff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="nf-moon" x2=".2" y2="1">
+      <stop stop-color="#fffdeb"/>
+      <stop offset="1" stop-color="#a9e7ff"/>
+    </linearGradient>
+    <pattern id="nf-high-rise" width="47" height="29" patternUnits="userSpaceOnUse">
+      <path fill="#5eaff8" opacity=".46" d="M1 4h5v5H1zm13 0h5v5h-5zM1 16h5v5H1zm26 0h6v5h-6z"/>
+      <path fill="#ffc887" opacity=".85" d="M27 4h6v5h-6zm-13 12h5v5h-5z"/>
+    </pattern>
+    <path id="nf-towers" d="M0 252V206h18v-14h27v25h26v-14h41v34h25v-22h68v13h17v-40h35v14h10v21h35v-16h18v21h24v-33h42v14h12v-10h15v24h14v-8h26v-20h27v26h20v-31h15v-7h31v26h37v-48h29v63h20v-34h30v62Z"/>
+  </defs>
+  <rect width="900" height="252" fill="url(#nf-blue-hour)"/>
+  <circle cx="716" cy="104" r="216" fill="url(#nf-lunar)"/>
+  <circle cx="716" cy="104" r="105" fill="#98d7ff" opacity=".09"/>
+  <circle cx="716" cy="104" r="88" fill="#98d7ff" opacity=".18"/>
+  <circle cx="716" cy="104" r="75" fill="url(#nf-moon)"/>
+  <path fill="#b8dfff" opacity=".32" d="M651 116h89l-10 4h-77zm50-64h71l5 5h-86zM671 71h29l-8 3h-40z"/>
+  <g fill="#a3d9ff">
+    <circle cx="49" cy="26" r="1.5"/>
+    <circle cx="124" cy="54" r="2.4"/>
+    <circle cx="266" cy="22" r="2"/>
+    <circle cx="410" cy="50" r="2.4"/>
+    <circle cx="158" cy="26" r="1.4"/>
+    <circle cx="235" cy="46" r="1.3"/>
+    <circle cx="341" cy="60" r="1.8"/>
+    <circle cx="465" cy="17" r="1.4"/>
+    <circle cx="503" cy="77" r="2.5"/>
+    <circle cx="479" cy="151" r="1.4"/>
+    <circle cx="578" cy="25" r="1.8"/>
+    <circle cx="597" cy="61" r="1.3"/>
+    <circle cx="618" cy="120" r="1.8"/>
+    <circle cx="674" cy="19" r="1.5"/>
+    <circle cx="812" cy="28" r="2"/>
+    <circle cx="870" cy="75" r="2.5"/>
+    <circle cx="44" cy="162" r="1.1"/>
+    <circle cx="491" cy="121" r="1.6"/>
+    <circle cx="545" cy="110" r="1.2"/>
+  </g>
+  <g fill="#fffde5" class="nf-pulse">
+    <path d="M537 30l2 9 8 2-8 2-2 9-2-9-9-2 9-2zm-205-6 1.6 6 6 1.5-6 1.5-1.6 6-1.6-6-6-1.5 6-1.5zM815 82l2 8 8 2-8 2-2 8-2-8-8-2 8-2z"/>
+  </g>
+  <!-- The tail points along local positive X. The head moves along negative X. -->
+  <g transform="translate(545 46) rotate(-18)">
+    <g class="nf-comet">
+      <path d="M0 -2L128 0L0 2Z" fill="url(#nf-falling)"/>
+      <circle r="7" fill="#9edbff" opacity=".25"/>
+      <circle r="3.4" fill="#fff"/>
+    </g>
+  </g>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
+    <text x="46" y="126" font-size="86" font-weight="740" letter-spacing="-2.5" fill="#f2faff">necofuryai</text>
+    <text x="51" y="168" font-size="27" font-weight="500" fill="#b6e3ff">Backend &amp; Cloud Infrastructure</text>
+  </g>
+  <path d="M0 252v-75h11v45h50v-35h15v28h27v-17h15v-12h20v27h33v-16h12v-16h21v41h59v-31h27v33h43v-42h37v17h48v-19h24v20h46v-30h14v-11h14v53h39v-44h30v20h54v-12h37v54h108v-53h26v-13h45v-43h32v47h53v92Z" fill="#326fbc"/>
+  <g fill="#154884">
+    <use href="#nf-towers"/>
+    <path d="M532 202L556 137L562 92L569 137L594 205Z"/>
+    <path d="M548 155h29v8h-29zm6-29h17v8h-17z"/>
+  </g>
+  <path d="M562 91v32m-4 13-15 54m22-54 17 54M551 161h23" stroke="#ffb278" stroke-width="2" fill="none"/>
+  <circle cx="562" cy="92" r="3.2" fill="#ff9775" class="nf-pulse"/>
+  <use href="#nf-towers" fill="url(#nf-high-rise)"/>
+  <path d="M0 229h38v-4h36v19h52v-6h48v-14h32v15h30v-12h72v12h24v-17h11v-14h22v14h25v19h22v-16h43v12h80v-30h64v-24h24v21h85v48H0Z" fill="#0b2557"/>
+  <path d="M22 239h17m134-6h16m61 3h31m73 0h26m36-3h22m109-15h24" stroke="#53a3f2" stroke-width="5" stroke-dasharray="7 4"/>
+  <g fill="none" stroke="#081c42">
+    <path d="M789 182Q838 135 851 52L900 18M820 184Q843 137 857 72L900 43M858 53Q872 75 900 80" stroke-width="1.7"/>
+    <path d="M855 35l-3 151m-12-134h35m-37 22h33" stroke-width="5"/>
+  </g>
+  <path d="M642 171h258v81H604v-43h38Z" fill="#061834"/>
+  <path d="M638 173h262" stroke="#66b8fb" stroke-width="4"/>
+  <path d="M638 177h262" stroke="#143663" stroke-width="6"/>
+  <g fill="#061834">
+    <path d="M673 172Q662 150 684 123L689 113Q675 105 679 88L679 68Q679 64 682 66L697 77Q706 74 716 77L730 65Q733 63 733 68L735 89Q738 106 722 116Q722 127 729 138Q743 156 730 173Z"/>
+    <path d="M680 101l-16-3m17 7-17 2m68-8 15-5m-13 9 17 1" stroke="#061834" stroke-width="2.3" fill="none" stroke-linecap="round"/>
+    <path d="M723 159C745 160 736 184 755 189C793 199 798 221 767 237" fill="none" stroke="#061834" stroke-width="13" stroke-linecap="round"/>
+    <g class="nf-nighttail">
+      <path d="M731 176C742 208 798 173 804 208Q807 227 788 227" fill="none" stroke="#1c4980" stroke-width="12" stroke-linecap="round"/>
+      <path d="M731 173C742 205 798 170 804 205Q807 224 788 224" fill="none" stroke="#061834" stroke-width="12" stroke-linecap="round"/>
+    </g>
+    <path d="M690 117q15 6 32 0" fill="none" stroke="#53a3f2" stroke-width="4"/>
+    <path d="M685 83l-2-11 10 7m26 1 10-8v11" fill="#315480"/>
+  </g>
+  <path d="M649 197h22v15h-22zm32 0h22v15h-22zm159 0h18v15h-18zm25 0h18v15h-18z" fill="#185494"/>
+  <path d="M649 197h22v15h-22zm215 0h19v15h-19z" fill="#ffce8c"/>
+  <path d="M660 196v17M873 196v17" stroke="#0b2650" stroke-width="3"/>
+</svg>

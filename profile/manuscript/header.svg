@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="252" viewBox="0 0 900 252" role="img" aria-labelledby="title description">
+  <title id="title">necofuryai</title>
+  <desc id="description">Backend and Cloud Infrastructure. A cat in a blue collar rests on a stack of books against a grid of manuscript paper.</desc>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .nf-booktail { transform-origin: 760px 150px; animation: nf-tail 4.3s ease-in-out infinite }
+      .nf-bookhead { transform-origin: 659px 143px; animation: nf-turn 8s ease-in-out infinite }
+      .nf-bookeyes { transform-origin: 660px 113px; animation: nf-eyes 5.1s ease-in-out infinite }
+
+      @keyframes nf-tail {
+        0%, 100% { transform: rotate(-3deg) }
+        50% { transform: rotate(8deg) }
+      }
+      @keyframes nf-turn {
+        0%, 26%, 75%, 100% { transform: rotate(0) }
+        41%, 61% { transform: rotate(-7deg) }
+      }
+      @keyframes nf-eyes {
+        0%, 21%, 26%, 78%, 83%, 100% { transform: scaleY(1) }
+        23.5%, 80.5% { transform: scaleY(.09) }
+      }
+    }
+  </style>
+  <defs>
+    <pattern id="nf-squares" width="36" height="36" patternUnits="userSpaceOnUse" x="16" y="0">
+      <path d="M36 0H0V36" stroke="#87c1ed" stroke-width="1.8" fill="none"/>
+    </pattern>
+    <linearGradient id="nf-wash">
+      <stop offset="0" stop-color="#f6fbff"/>
+      <stop offset=".42" stop-color="#f6fbff"/>
+      <stop offset=".71" stop-color="#f6fbff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="252" fill="#e3f3ff"/>
+  <rect width="900" height="252" fill="url(#nf-squares)"/>
+  <rect width="900" height="252" fill="url(#nf-wash)"/>
+  <path d="M12 0V252M18 0V252" stroke="#53a3f2" stroke-width="2"/>
+  <g transform="translate(55 32)">
+    <rect width="204" height="34" fill="#ecf6ff" stroke="#77b9eb" stroke-width="1.5"/>
+    <path d="M34 0v34M68 0v34M102 0v34M136 0v34M170 0v34" stroke="#77b9eb" stroke-width="1.5"/>
+    <text x="17 51 85 119 153 187" y="25" fill="#105998" text-anchor="middle" font-family="Hiragino Mincho ProN,Yu Mincho,serif" font-size="22" font-weight="600">ねこふりゃい</text>
+  </g>
+  <text x="52" y="149" fill="#0d2d52" font-family="Georgia,Palatino,serif" font-size="94" font-weight="700" letter-spacing="-4">necofuryai</text>
+  <text x="57" y="208" font-size="27" fill="#205c94" font-weight="500" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">Backend &amp; Cloud Infrastructure</text>
+  <ellipse cx="710" cy="225" rx="163" ry="11" fill="#9dcdf0" opacity=".53"/>
+  <g transform="rotate(1.5 700 202)">
+    <path d="M845 187H592Q574 187 574 205Q574 223 592 223H845" fill="#17609d" stroke="#0b487b" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M844 191H685Q668 205 685 219H844Q835 205 844 191" fill="#fefcf3"/>
+    <path d="M686 201H839M702 210H838" stroke="#c4d6e6" stroke-width="2"/>
+    <path d="M600 197v15m7-15v15" stroke="#98d8ff" stroke-width="3"/>
+  </g>
+  <g transform="rotate(-3 710 176)">
+    <path d="M560 152H811Q830 152 830 171Q830 190 811 190H560Z" fill="#53a3f2"/>
+    <path d="M562 157H750Q767 171 750 185H562Q571 171 562 157" fill="#fffef6"/>
+    <path d="M567 167H747M567 175H734" stroke="#c4d6e6" stroke-width="2"/>
+    <path d="M614 171h24v64l-12-10-12 10z" fill="#1768ba"/>
+    <path d="M787 162v18m7-18v18" stroke="#dcf1ff" stroke-width="3"/>
+  </g>
+  <g fill="#102e50">
+    <g class="nf-booktail">
+      <path d="M754 141C840 183 870 110 824 89C800 78 831 52 843 68" fill="none" stroke="#102e50" stroke-width="20" stroke-linecap="round"/>
+      <path d="M826 150l-9-15m20 3-15-10" stroke="#416995" stroke-width="6"/>
+    </g>
+    <path d="M639 156Q630 94 713 84C762 79 804 105 795 149L777 153Z"/>
+    <path d="M717 86q-9 13-4 23 8-4 16-24m15 1q-9 15-5 22 7-3 15-19" fill="#31597d"/>
+    <path d="M640 144C626 141 618 157 622 168C625 180 650 179 652 168L656 145M672 145q-13 45 17 34Q698 175 698 143"/>
+    <path d="M631 171v-6m8 7v-6m41 10v-7m8 5v-6" stroke="#6a91b6" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M636 142Q672 158 702 132" stroke="#53a3f2" fill="none" stroke-width="9"/>
+    <circle cx="661" cy="152" r="7" fill="#ffbe57"/>
+    <g class="nf-bookhead">
+      <path d="M605 96L604 49Q604 42 611 46L643 71Q660 66 681 72L709 47Q716 41 716 49L714 99C727 164 588 166 605 96"/>
+      <path d="M613 83l-1-24 18 16m61 0 17-16-1 25" fill="#6faee4"/>
+      <g fill="#ecf8ff" class="nf-bookeyes">
+        <ellipse cx="633" cy="108" rx="7.6" ry="10"/>
+        <ellipse cx="684" cy="108" rx="7.6" ry="10"/>
+        <g fill="#102e50">
+          <ellipse cx="631" cy="109" rx="3.6" ry="7.2"/>
+          <ellipse cx="682" cy="109" rx="3.6" ry="7.2"/>
+        </g>
+      </g>
+      <path d="M653 118h11l-5.5 6z" fill="#ffbe88"/>
+      <path d="M659 124q-4 7-11 3m11-3q3 7 10 3" fill="none" stroke="#d8eaf9" stroke-width="2" stroke-linecap="round"/>
+      <path d="M612 114l-28-6m31 14-29 3m116-10 33-9m-32 16 30 3" fill="none" stroke="#102e50" stroke-width="3" stroke-linecap="round"/>
+    </g>
+  </g>
+  <path d="M577 62l-12-18m25 10-4-22m-17 44-20-7" fill="none" stroke="#398ddb" stroke-width="5" stroke-linecap="round"/>
+</svg>

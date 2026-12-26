@@ -1,7 +1,8 @@
+<!-- profile-rotation: 2026-12-27 night -->
+
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./profile/header-static.svg" />
   <img
-    src="./profile/header.svg"
+    src="./profile/night/header.svg"
     alt="necofuryai — Software engineer working on backend systems, cloud infrastructure, developer tools, and open source"
     width="100%"
   />
@@ -12,6 +13,10 @@
   <a href="https://necofuryai.dev/en/about/">About me</a> &nbsp;·&nbsp;
   <a href="https://necofuryai.dev/en/archive/">Blog</a>
 </p>
+
+## 🤝 Open Source Contributions
+
+[Biome](https://github.com/biomejs/biome/pull/11876) · [Cloudflare Skills](https://github.com/cloudflare/skills/pull/220) · [Claude Code Action](https://github.com/anthropics/claude-code-action/pull/1580) · [Details](https://necofuryai.dev/en/about/#open-source-heading)
 
 ## ⚡ Tech Stack
 
@@ -134,8 +139,7 @@
 </picture>
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./profile/footer-static.svg" />
-  <img src="./profile/footer.svg" alt="" width="100%" />
+  <img src="./profile/night/footer.svg" alt="" width="100%" />
 </picture>
 
 <!--📊

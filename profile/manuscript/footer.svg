@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="96" viewBox="0 0 900 96" aria-hidden="true">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .nf-print { animation: nf-steps 6s var(--delay, 0s) infinite both }
+
+      @keyframes nf-steps {
+        0%, 5%, 95%, 100% { opacity: .14 }
+        10%, 65% { opacity: .96 }
+      }
+    }
+  </style>
+  <defs>
+    <pattern id="nf-footer-grid" width="36" height="36" patternUnits="userSpaceOnUse" y="10">
+      <path d="M36 0H0V36" stroke="#b1d8f7" stroke-width="1.6" fill="none"/>
+    </pattern>
+    <g id="nf-print" fill="#2279c4">
+      <ellipse cx="-8" cy="-11" rx="3.6" ry="5" transform="rotate(-18 -8 -11)"/>
+      <ellipse cx="2" cy="-14" rx="3.8" ry="5.6"/>
+      <ellipse cx="12" cy="-9" rx="3.6" ry="5" transform="rotate(20 12 -9)"/>
+      <path d="M-10 1Q1-15 12 2C21 16 8 13 2 11C-4 12-20 16-10 1Z"/>
+    </g>
+  </defs>
+  <rect width="900" height="96" fill="#f2f9ff"/>
+  <rect width="900" height="96" fill="url(#nf-footer-grid)"/>
+  <path d="M12 0V96M18 0V96" stroke="#53a3f2" stroke-width="2"/>
+  <g transform="translate(45 54) rotate(-5)">
+    <path d="M0 0h180v22H0z" fill="#216fbc"/>
+    <path d="M0 5h180v9H0z" fill="#53a3f2"/>
+    <path d="M180 0l35 11-35 11z" fill="#f8ca8c"/>
+    <path d="M202 7l13 4-13 4z" fill="#102e50"/>
+    <path d="M0 0h14v22H0z" fill="#102e50"/>
+    <path d="M15 0h5v22h-5z" fill="#e2f2ff"/>
+  </g>
+  <g transform="translate(331 44) rotate(66)">
+    <use href="#nf-print" class="nf-print"/>
+  </g>
+  <g transform="translate(413 65) rotate(85)">
+    <use href="#nf-print" class="nf-print" style="--delay: .38s"/>
+  </g>
+  <g transform="translate(498 32) rotate(62)">
+    <use href="#nf-print" class="nf-print" style="--delay: .76s"/>
+  </g>
+  <g transform="translate(587 54) rotate(83)">
+    <use href="#nf-print" class="nf-print" style="--delay: 1.14s"/>
+  </g>
+  <g transform="translate(680 30) rotate(91)">
+    <use href="#nf-print" class="nf-print" style="--delay: 1.52s"/>
+  </g>
+  <g transform="translate(759 61) rotate(106)">
+    <use href="#nf-print" class="nf-print" style="--delay: 1.9s"/>
+  </g>
+  <g transform="translate(842 48) rotate(7)">
+    <rect x="-27" y="-27" width="54" height="54" rx="6" fill="#287ad0"/>
+    <rect x="-22" y="-22" width="44" height="44" rx="3" fill="none" stroke="#c7e7ff" stroke-width="1.8"/>
+    <path d="M-13-12h26L0 0V12q0 6-8 2" fill="none" stroke="#fff" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+</svg>

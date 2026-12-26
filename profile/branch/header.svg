@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="252" viewBox="0 0 900 252" role="img" aria-labelledby="title description">
+  <title id="title">necofuryai</title>
+  <desc id="description">Backend and Cloud Infrastructure. A blue pixel cat peeks over a Git branch.</desc>
+  <style>
+    @media (prefers-color-scheme: dark) {
+      .pale-fill { fill: #1f4164 }
+      .grid-fill { fill: #101f31 }
+      .rail-stroke { stroke: #53a3f2 }
+      .pixel-stroke { stroke: #e0f4ff }
+      .pixel-fill { fill: #e0f4ff }
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .nf-run { animation: nf-path 5s linear infinite }
+      .nf-peek { animation: nf-peek 6s steps(5, end) infinite }
+      .nf-pulse { animation: nf-glow 3.2s ease-in-out infinite }
+
+      @keyframes nf-path {
+        from { stroke-dashoffset: 24 }
+        to { stroke-dashoffset: -806 }
+      }
+      @keyframes nf-peek {
+        0%, 29%, 100% { transform: translateY(0) }
+        37%, 92% { transform: translateY(35px) }
+      }
+      @keyframes nf-glow {
+        0%, 100% { opacity: 1 }
+        55% { opacity: .26 }
+      }
+    }
+  </style>
+  <defs>
+    <pattern id="nf-dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <rect x="9" y="9" width="2" height="2" fill="#c5e1f9" class="pale-fill"/>
+    </pattern>
+    <clipPath id="nf-branch-edge">
+      <rect x="735" y="0" width="112" height="68"/>
+    </clipPath>
+    <path id="nf-track" d="M203 183H357L397 223H585L625 183H900"/>
+    <g id="nf-point">
+      <circle r="9" fill="#eaf6ff" stroke="#2374ce" stroke-width="5" class="grid-fill rail-stroke"/>
+    </g>
+  </defs>
+  <rect width="900" height="252" rx="2" fill="#eaf6ff" class="grid-fill"/>
+  <rect width="900" height="252" fill="url(#nf-dots)"/>
+  <g stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M0 183H900" stroke="#2374ce" class="rail-stroke"/>
+    <use href="#nf-track" stroke="#53a3f2"/>
+    <use href="#nf-track" stroke="#113465" class="nf-run pixel-stroke" stroke-dasharray="20 810"/>
+  </g>
+  <use href="#nf-point" x="245" y="183"/>
+  <use href="#nf-point" x="357" y="183"/>
+  <use href="#nf-point" x="510" y="183"/>
+  <use href="#nf-point" x="625" y="183"/>
+  <use href="#nf-point" x="753" y="183"/>
+  <use href="#nf-point" x="850" y="183"/>
+  <g stroke="#53a3f2" stroke-width="5" fill="#eaf6ff" class="grid-fill">
+    <circle cx="430" cy="223" r="9"/>
+    <circle cx="553" cy="223" r="9"/>
+  </g>
+  <g transform="translate(-635 115)">
+    <g clip-path="url(#nf-branch-edge)">
+      <g class="nf-peek">
+        <g transform="translate(736 6) scale(5)" shape-rendering="crispEdges" fill="#0c3468">
+          <path d="M2 12V2h1V1h2v1h1v1h1v1h8V3h1V2h1V1h2v1h1v10Z"/>
+          <path fill="#53a3f2" d="M3 12V3h2v1h1v1h10V4h1V3h2v9Z"/>
+          <path d="M6 8h2v3H6zM14 8h2v3h-2zM10 10h2v1h-2zM9 5h1v2H9zM12 5h1v2h-1z"/>
+        </g>
+      </g>
+    </g>
+    <path stroke="#2374ce" stroke-width="6" d="M725 68h136" class="rail-stroke"/>
+    <path fill="#53a3f2" stroke="#0c3468" stroke-width="4" stroke-linejoin="round" d="M753 73V61h19v12zm45 0V61h19v12z"/>
+  </g>
+  <path fill="#e9a234" d="M210 85h6v9h9v6h-9v9h-6v-9h-9v-6h9zM95 65h4v6h6v4h-6v6h-4v-6h-6v-4h6z" class="nf-pulse"/>
+  <g fill="#113465" transform="translate(305 31) scale(8.7)" shape-rendering="crispEdges" class="pixel-fill">
+    <path fill-rule="evenodd" d="M0 2H4V3H5V7H4V3H1V7H0Z
+      M7 2h4v1h1v2H8v1h4v1H7V6H6V3h1ZM8 3v1h3V3Z
+      M14 2h4v1h-4v3h4v1h-4V6h-1V3h1Z
+      M20 2h3v1h1v3h-1v1h-3V6h-1V3h1ZM20 3v3h3V3Z
+      M27 0h3v1h-3v1h2v1h-2v4h-1V3h-1V2h1V1h1Z
+      M31 2h1v4h3V2h1v5h-4V6h-1Z
+      M38 2h1v1h1V2h3v1h-3v1h-1v3h-1Z
+      M44 2h1v4h3V2h1v6h-1v1h-4V8h4V7h-3V6h-1Z
+      M51 2h4v1h1v4h-5V6h-1V5h1V4h4V3h-4ZM52 5v1h3V5Z
+      M59 0h1v1h-1ZM58 2h2v4h1v1h-4V6h2V3h-1Z"/>
+  </g>
+  <text x="304" y="142" font-size="27" fill="#113465" font-family="Menlo, Consolas, monospace" class="pixel-fill">Backend &amp; Cloud Infrastructure</text>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="96" viewBox="0 0 900 96" aria-hidden="true">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .nf-train { animation: nf-train 13s linear -6.8s infinite }
+
+      @keyframes nf-train {
+        from { transform: translateX(-740px) }
+        to { transform: translateX(930px) }
+      }
+    }
+  </style>
+  <defs>
+    <linearGradient id="nf-dusk" x2="0" y2="1">
+      <stop stop-color="#12356c"/>
+      <stop offset="1" stop-color="#53a3f2"/>
+    </linearGradient>
+    <g id="nf-car">
+      <rect width="205" height="36" rx="3" fill="#75bffe"/>
+      <path fill="#0e3374" d="M0 3h205v22H0zM0 31h205v5H0z"/>
+      <path d="M5 4h194v16H5z" fill="#ffe5b5"/>
+      <path d="M16 4v16m16-16v16M50 4v16M72 4v16M88 4v16M105 4v16M121 4v16M138 4v16M160 4v16M181 4v16" stroke="#103b72" stroke-width="4"/>
+      <path d="M34 3v30m35-30v30m72-30v30m35-30v30" stroke="#4e94d8" stroke-width="5"/>
+      <path d="M51 0V-4h40v4m26 0v-4h30v4" fill="#173566"/>
+      <path d="M14 36h20m128 0h27" stroke="#081d3d" stroke-width="7"/>
+    </g>
+  </defs>
+  <rect width="900" height="96" fill="url(#nf-dusk)"/>
+  <path d="M0 71V31h42v21h16V32h14V19h33v44h57V37h49v31h31V31h28v21h51V21h22v35h27V39h62v20h35V15h43v45h22V43h29v14h63V36h34v20h48V28h56v25h22V20h19v16h45v21h13V23h39v48Z" fill="#1a508b"/>
+  <path d="M74 32h31m61 15h51m32-5h21m112 9h35m59-23h31m207 13h42m37 3h48m28-8h20" stroke="#ffcf86" stroke-width="4" stroke-dasharray="6 6"/>
+  <path d="M0 9Q112 25 234 6Q331 21 448 7Q570 24 661 7Q773 23 900 6" stroke="#071e44" stroke-width="1.5" fill="none"/>
+  <g class="nf-train">
+    <g transform="translate(0 35)">
+      <use href="#nf-car"/>
+      <use href="#nf-car" x="211"/>
+      <use href="#nf-car" x="422"/>
+      <path d="M627 0h25q9 0 13 11l9 20q2 5-5 5h-42z" fill="#84ceff"/>
+      <path d="M637 4h22l8 17h-30z" fill="#0d2952"/>
+      <path d="M666 26h6" stroke="#fff2a5" stroke-width="5"/>
+      <path d="M670 25l65-13v28l-65-11Z" fill="#ffdd88" opacity=".17"/>
+    </g>
+  </g>
+  <path d="M0 75h900v21H0z" fill="#061834"/>
+  <path d="M0 81h900" stroke="#27528d" stroke-width="3"/>
+  <path d="M234 1v78M449 1v78M661 1v78" stroke="#081d43" stroke-width="4"/>
+  <path d="M216 7h36M430 7h37M643 7h36" stroke="#081d43" stroke-width="3"/>
+</svg>
