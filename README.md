@@ -69,52 +69,40 @@
 <summary>More activity charts</summary>
 
 <p align="center">
-  <img
-    src="https://raw.githubusercontent.com/necofuryai/necofuryai/main/profile-summary-card-output/github/0-profile-details.svg#gh-light-mode-only"
-    alt="GitHub profile details"
-    width="700"
-  />
-  <img
-    src="https://raw.githubusercontent.com/necofuryai/necofuryai/main/profile-summary-card-output/tokyonight/0-profile-details.svg#gh-dark-mode-only"
-    alt="GitHub profile details"
-    width="700"
-  />
-  <br />
-  <a href="https://github.com/Ashutosh00710/github-readme-activity-graph#gh-light-mode-only">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/necofuryai/necofuryai/main/profile-summary-card-output/tokyonight/0-profile-details.svg" />
     <img
-      src="https://jeskei-readme-activity-graph.vercel.app/graph?username=necofuryai&amp;theme=tokyo-day&amp;custom_title=Contribution%20Graph%20in%20the%20last%2031%20days&amp;hide_border=true#gh-light-mode-only"
+      src="https://raw.githubusercontent.com/necofuryai/necofuryai/main/profile-summary-card-output/github/0-profile-details.svg"
+      alt="GitHub profile details"
+      width="700"
+    />
+  </picture>
+  <br />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://jeskei-readme-activity-graph.vercel.app/graph?username=necofuryai&amp;theme=tokyo-night&amp;custom_title=Contribution%20Graph%20in%20the%20last%2031%20days&amp;hide_border=true" />
+    <img
+      src="https://jeskei-readme-activity-graph.vercel.app/graph?username=necofuryai&amp;theme=tokyo-day&amp;custom_title=Contribution%20Graph%20in%20the%20last%2031%20days&amp;hide_border=true"
       alt="Contribution graph for the last 31 days"
       width="700"
     />
-  </a>
-  <a href="https://github.com/Ashutosh00710/github-readme-activity-graph#gh-dark-mode-only">
-    <img
-      src="https://jeskei-readme-activity-graph.vercel.app/graph?username=necofuryai&amp;theme=tokyo-night&amp;custom_title=Contribution%20Graph%20in%20the%20last%2031%20days&amp;hide_border=true#gh-dark-mode-only"
-      alt="Contribution graph for the last 31 days"
-      width="700"
-    />
-  </a>
+  </picture>
   <br />
-  <img
-    src="https://raw.githubusercontent.com/necofuryai/necofuryai/main/profile-summary-card-output/github/1-repos-per-language.svg#gh-light-mode-only"
-    alt="Top languages by repository"
-    width="340"
-  />
-  <img
-    src="https://raw.githubusercontent.com/necofuryai/necofuryai/main/profile-summary-card-output/tokyonight/1-repos-per-language.svg#gh-dark-mode-only"
-    alt="Top languages by repository"
-    width="340"
-  />
-  <img
-    src="https://raw.githubusercontent.com/necofuryai/necofuryai/main/profile-summary-card-output/github/2-most-commit-language.svg#gh-light-mode-only"
-    alt="Top languages by commit"
-    width="340"
-  />
-  <img
-    src="https://raw.githubusercontent.com/necofuryai/necofuryai/main/profile-summary-card-output/tokyonight/2-most-commit-language.svg#gh-dark-mode-only"
-    alt="Top languages by commit"
-    width="340"
-  />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/necofuryai/necofuryai/main/profile-summary-card-output/tokyonight/1-repos-per-language.svg" />
+    <img
+      src="https://raw.githubusercontent.com/necofuryai/necofuryai/main/profile-summary-card-output/github/1-repos-per-language.svg"
+      alt="Top languages by repository"
+      width="340"
+    />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/necofuryai/necofuryai/main/profile-summary-card-output/tokyonight/2-most-commit-language.svg" />
+    <img
+      src="https://raw.githubusercontent.com/necofuryai/necofuryai/main/profile-summary-card-output/github/2-most-commit-language.svg"
+      alt="Top languages by commit"
+      width="340"
+    />
+  </picture>
 </p>
 </details>
 
@@ -129,16 +117,14 @@
 
 ## :snake: :snake: :snake:
 
-<img
-  src="https://raw.githubusercontent.com/necofuryai/necofuryai/output/github-contribution-grid-snake.svg#gh-light-mode-only"
-  alt="GitHub contribution grid snake animation"
-  width="100%"
-/>
-<img
-  src="https://raw.githubusercontent.com/necofuryai/necofuryai/output/github-contribution-grid-snake-dark.svg#gh-dark-mode-only"
-  alt="GitHub contribution grid snake animation"
-  width="100%"
-/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/necofuryai/necofuryai/output/github-contribution-grid-snake-dark.svg" />
+  <img
+    src="https://raw.githubusercontent.com/necofuryai/necofuryai/output/github-contribution-grid-snake.svg"
+    alt="GitHub contribution grid snake animation"
+    width="100%"
+  />
+</picture>
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./profile/footer-static.svg" />
