@@ -9,7 +9,7 @@
 
     @media (prefers-reduced-motion: no-preference) {
       .nf-run { animation: nf-path 5s linear infinite }
-      .nf-peek { animation: nf-peek 6s steps(5, end) -3s infinite }
+      .nf-peek { animation: nf-peek 6s steps(8, end) -3s infinite }
 
       @keyframes nf-path {
         from { stroke-dashoffset: 24 }
@@ -17,7 +17,7 @@
       }
       @keyframes nf-peek {
         0%, 29%, 100% { transform: translateY(0) }
-        37%, 92% { transform: translateY(35px) }
+        37%, 92% { transform: translateY(40px) }
       }
     }
   </style>
@@ -25,31 +25,37 @@
     <pattern id="nf-dots" width="20" height="20" patternUnits="userSpaceOnUse">
       <rect x="9" y="9" width="2" height="2" fill="#c5e1f9" class="pale-fill"/>
     </pattern>
+    <clipPath id="nf-branch-edge">
+      <rect width="900" height="68"/>
+    </clipPath>
   </defs>
   <rect width="900" height="96" fill="#eaf6ff" class="grid-fill"/>
   <rect width="900" height="96" fill="url(#nf-dots)"/>
-  <g fill="none" stroke-width="6" stroke-linejoin="round">
-    <path stroke="#2374ce" d="M0 68H900" class="rail-stroke"/>
-    <path stroke="#53a3f2" d="M59 68H148L108 28H0M146 68H238L278 28H483L523 68H730"/>
-    <path d="M0 68H238L278 28H483L523 68H800" stroke="#113465" class="nf-run pixel-stroke" stroke-dasharray="20 810"/>
-  </g>
-  <g fill="#eaf6ff" stroke="#2374ce" stroke-width="5" class="grid-fill rail-stroke">
-    <circle cx="66" cy="68" r="9"/>
-    <circle cx="148" cy="68" r="9"/>
-    <circle cx="238" cy="68" r="9"/>
-    <circle cx="336" cy="28" r="9" stroke="#53a3f2"/>
-    <circle cx="431" cy="28" r="9" stroke="#53a3f2"/>
-    <circle cx="523" cy="68" r="9"/>
-    <circle cx="671" cy="68" r="9"/>
-  </g>
-  <g class="nf-peek">
-    <g transform="translate(736 6) scale(5)" shape-rendering="crispEdges" fill="#0c3468">
-      <path d="M2 12V2h1V1h2v1h1v1h1v1h8V3h1V2h1V1h2v1h1v10Z"/>
-      <path fill="#53a3f2" d="M3 12V3h2v1h1v1h10V4h1V3h2v9Z"/>
-      <path d="M6 8h2v3H6zM14 8h2v3h-2zM10 10h2v1h-2zM9 5h1v2H9zM12 5h1v2h-1z"/>
+  <!-- Mirror the scene vertically so the cat peeks down from the branch. -->
+  <g transform="translate(0 96) scale(1 -1)">
+    <g clip-path="url(#nf-branch-edge)">
+      <g class="nf-peek">
+        <g transform="translate(736 1) scale(5)" shape-rendering="crispEdges" fill="#0c3468">
+          <path d="M2 13V2h1V1h2v1h1v1h1v1h8V3h1V2h1V1h2v1h1v11Z"/>
+          <path fill="#53a3f2" d="M3 13V3h2v1h1v1h10V4h1V3h2v10Z"/>
+          <path d="M6 8h2v3H6zM14 8h2v3h-2zM10 10h2v1h-2zM9 5h1v2H9zM12 5h1v2h-1z"/>
+        </g>
+      </g>
     </g>
+    <g fill="none" stroke-width="6" stroke-linejoin="round">
+      <path stroke="#2374ce" d="M0 68H900" class="rail-stroke"/>
+      <path stroke="#53a3f2" d="M59 68H148L108 28H0M146 68H238L278 28H483L523 68H730"/>
+      <path d="M0 68H238L278 28H483L523 68H730" stroke="#113465" class="nf-run pixel-stroke" stroke-dasharray="20 810"/>
+    </g>
+    <g fill="#eaf6ff" stroke="#2374ce" stroke-width="5" class="grid-fill rail-stroke">
+      <circle cx="66" cy="68" r="9"/>
+      <circle cx="148" cy="68" r="9"/>
+      <circle cx="238" cy="68" r="9"/>
+      <circle cx="336" cy="28" r="9" stroke="#53a3f2"/>
+      <circle cx="431" cy="28" r="9" stroke="#53a3f2"/>
+      <circle cx="523" cy="68" r="9"/>
+      <circle cx="671" cy="68" r="9"/>
+    </g>
+    <path fill="#53a3f2" stroke="#0c3468" stroke-width="4" stroke-linejoin="round" d="M751 73V61h20v12zm60 0V61h20v12z"/>
   </g>
-  <path fill="#eaf6ff" d="M731 70h119v26H731z" class="grid-fill"/>
-  <path stroke="#2374ce" stroke-width="6" d="M725 68h136" class="rail-stroke"/>
-  <path fill="#53a3f2" stroke="#0c3468" stroke-width="4" stroke-linejoin="round" d="M753 73V61h19v12zm45 0V61h19v12z"/>
 </svg>

@@ -12,7 +12,7 @@
 
     @media (prefers-reduced-motion: no-preference) {
       .nf-run { animation: nf-path 5s linear infinite }
-      .nf-peek { animation: nf-peek 6s steps(5, end) infinite }
+      .nf-peek { animation: nf-peek 6s steps(8, end) infinite }
       .nf-pulse { animation: nf-glow 3.2s ease-in-out infinite }
 
       @keyframes nf-path {
