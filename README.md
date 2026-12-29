@@ -1,8 +1,8 @@
-<!-- profile-rotation: 2026-12-28 night,wave -->
+<!-- profile-rotation: 2026-12-29 night,wave,manuscript -->
 
 <picture>
   <img
-    src="./profile/header.svg"
+    src="./profile/manuscript/header.svg"
     alt="necofuryai — Software engineer working on backend systems, cloud infrastructure, developer tools, and open source"
     width="100%"
   />
@@ -139,7 +139,7 @@
 </picture>
 
 <picture>
-  <img src="./profile/footer.svg" alt="" width="100%" />
+  <img src="./profile/manuscript/footer.svg" alt="" width="100%" />
 </picture>
 
 <!--📊
