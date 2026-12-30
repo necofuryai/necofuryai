@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Activity, Rank: B+</title>
-        <desc id="descId">Total Commits  (last year) : 1620, Total PRs: 333, Total PRs Merged: 322, Total Issues: 6, Contributed to (last year): 4</desc>
+        <desc id="descId">Total Commits  (last year) : 1645, Total PRs: 357, Total PRs Merged: 346, Total Issues: 6, Contributed to (last year): 4</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 120.05898980953899;
+        stroke-dashoffset: 119.85171542892839;
       }
     }
   
@@ -166,7 +166,7 @@
         x="219.01"
         y="12.5"
         data-testid="prs"
-      >333</text>
+      >357</text>
     </g>
   </g><g transform="translate(0, 56)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
@@ -181,7 +181,7 @@
         x="219.01"
         y="12.5"
         data-testid="prs_merged"
-      >322</text>
+      >346</text>
     </g>
   </g><g transform="translate(0, 84)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
