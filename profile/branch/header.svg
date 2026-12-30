@@ -11,13 +11,14 @@
     }
 
     @media (prefers-reduced-motion: no-preference) {
-      .nf-run { animation: nf-path 5s linear infinite }
+      .nf-run { animation: nf-path 10s linear infinite }
+      .nf-branch { animation-delay: -5s }
       .nf-peek { animation: nf-peek 6s steps(8, end) infinite }
       .nf-pulse { animation: nf-glow 3.2s ease-in-out infinite }
 
       @keyframes nf-path {
         from { stroke-dashoffset: 24 }
-        to { stroke-dashoffset: -806 }
+        50%, 100% { stroke-dashoffset: -806 }
       }
       @keyframes nf-peek {
         0%, 29%, 100% { transform: translateY(0) }
@@ -46,7 +47,10 @@
   <g stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none">
     <path d="M0 183H900" stroke="#2374ce" class="rail-stroke"/>
     <use href="#nf-track" stroke="#53a3f2"/>
-    <use href="#nf-track" stroke="#113465" class="nf-run pixel-stroke" stroke-dasharray="20 810"/>
+    <g stroke="#113465" class="pixel-stroke" stroke-dasharray="20 810">
+      <path d="M203 183H900" class="nf-run"/>
+      <use href="#nf-track" class="nf-run nf-branch" stroke-dashoffset="24"/>
+    </g>
   </g>
   <use href="#nf-point" x="245" y="183"/>
   <use href="#nf-point" x="357" y="183"/>

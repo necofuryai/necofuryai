@@ -8,12 +8,13 @@
     }
 
     @media (prefers-reduced-motion: no-preference) {
-      .nf-run { animation: nf-path 5s linear infinite }
+      .nf-run { animation: nf-path 10s linear infinite }
+      .nf-branch { animation-delay: -5s }
       .nf-peek { animation: nf-peek 6s steps(8, end) -3s infinite }
 
       @keyframes nf-path {
         from { stroke-dashoffset: 24 }
-        to { stroke-dashoffset: -806 }
+        50%, 100% { stroke-dashoffset: -806 }
       }
       @keyframes nf-peek {
         0%, 29%, 100% { transform: translateY(0) }
@@ -28,6 +29,7 @@
     <clipPath id="nf-branch-edge">
       <rect width="900" height="68"/>
     </clipPath>
+    <path id="nf-track" d="M0 28H108L148 68H238L278 28H483L523 68H730"/>
   </defs>
   <rect width="900" height="96" fill="#eaf6ff" class="grid-fill"/>
   <rect width="900" height="96" fill="url(#nf-dots)"/>
@@ -44,8 +46,12 @@
     </g>
     <g fill="none" stroke-width="6" stroke-linejoin="round">
       <path stroke="#2374ce" d="M0 68H900" class="rail-stroke"/>
-      <path stroke="#53a3f2" d="M59 68H148L108 28H0M146 68H238L278 28H483L523 68H730"/>
-      <path d="M0 68H238L278 28H483L523 68H730" stroke="#113465" class="nf-run pixel-stroke" stroke-dasharray="20 810"/>
+      <path stroke="#53a3f2" d="M59 68H148"/>
+      <use href="#nf-track" stroke="#53a3f2"/>
+      <g stroke="#113465" class="pixel-stroke" stroke-dasharray="20 810">
+        <path d="M0 68H730" class="nf-run"/>
+        <use href="#nf-track" class="nf-run nf-branch" stroke-dashoffset="24"/>
+      </g>
     </g>
     <g fill="#eaf6ff" stroke="#2374ce" stroke-width="5" class="grid-fill rail-stroke">
       <circle cx="66" cy="68" r="9"/>
